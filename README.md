@@ -286,12 +286,6 @@ Contributions are welcome! Fork the repo, create a feature branch, and open a PR
 4. `git push origin feature/AmazingFeature`
 5. Open a Pull Request
 
-### Contributors
-
-<a href="https://github.com/zhaoxuya520/reverse-skill/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=zhaoxuya520/reverse-skill" alt="contributors" />
-</a>
-
 <p align="right">(<a href="#contributing">back to top</a>)</p>
 
 <a id="license"></a>

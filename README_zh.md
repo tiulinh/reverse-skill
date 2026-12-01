@@ -280,12 +280,6 @@ GitHub Actions 会在 Windows 与 Ubuntu 上执行同一套核心检查。
 4. `git push origin feature/AmazingFeature`
 5. 提交 Pull Request
 
-### 贡献者
-
-<a href="https://github.com/zhaoxuya520/reverse-skill/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=zhaoxuya520/reverse-skill" alt="contributors" />
-</a>
-
 <p align="right">(<a href="#贡献">返回顶部</a>)</p>
 
 <a id="许可证"></a>
