@@ -313,8 +313,7 @@ Special thanks to the OLLVM deobfuscation ecosystem contributors and everyone wh
 
 ## Contact
 
-- **Email:** [ww7517437@gmail.com](mailto:ww7517437@gmail.com)
-- **Issues:** [GitHub Issues](https://github.com/zhaoxuya520/reverse-skill/issues)
+- **Email:** [tiulinh@yahoo.com](mailto:tiulinh@yahoo.com)
 
 ## Disclaimer
 

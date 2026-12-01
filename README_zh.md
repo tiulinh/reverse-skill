@@ -307,10 +307,9 @@ GitHub Actions 会在 Windows 与 Ubuntu 上执行同一套核心检查。
 
 ## 联系方式
 
-- **邮箱**：[ww7517437@gmail.com](mailto:ww7517437@gmail.com)
+- **邮箱**：[tiulinh@yahoo.com](mailto:tiulinh@yahoo.com)
 - **QQ 群**：942400892
 - **Discord**：[reverse-skill 社区](https://discord.gg/TECd3bMRR)
-- **问题反馈**：[GitHub Issues](https://github.com/zhaoxuya520/reverse-skill/issues)
 
 ## 免责声明
 
